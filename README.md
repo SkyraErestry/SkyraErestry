@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Elisabeth👋
 
-<!--
-**SkyraErestry/SkyraErestry** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Computer Science student at the University of Konstanz with an interest in **Data Analytics** and **Data Engineering**.
 
-Here are some ideas to get you started:
+## About me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* 🎓 B.Sc. Computer Science student
+* 📊 Interested in Data Analytics & Data Engineering
+* 🐍 Working with Python and SQL
+* 🧠 Currently expanding my skills in algorithms, databases, and data analysis
+* 📍 Based in St. Gallen, Switzerland
+
+## Projects
+
+I'm currently building and improving projects related to:
+
+* Data analysis and data cleaning
+* Python
+* SQL and databases
+* Algorithms and data structures
+
+More projects will be added as I progress through my studies.
+
+## Tech
+
+`Python` · `SQL` · `pandas` · `Git` · `C++` · `PostgreSQL`
